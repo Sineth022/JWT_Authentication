@@ -1,0 +1,15 @@
+server:
+  port: 8080
+
+spring:
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    username: root
+    url: jdbc:mysql://localhost:3306/authentication
+    password: ''
+  application:
+    name: JWT_Authentication
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: 'true'
